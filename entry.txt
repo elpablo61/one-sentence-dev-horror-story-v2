@@ -1,0 +1,1 @@
+You typed rm -rf * in /var/www at 2 AM, watched the terminal swallow three years of uploads in four seconds, and only then noticed the prompt said production.
